@@ -23,6 +23,8 @@ If the function is really exponential, the value for one bounce will be a consta
 The original activity was about bounce heights, not the times between bounces. If a bouncing ball loses a constant fraction of its energy on a bounce (i.e., its coefficient of restitution is _constant_, a property only of the ball and the surface), does that mean that the pattern of heights is exponential? Is that also true of the pattern of times? 
 
 Yes and yes — but the base of the exponent for time (ours is about b = 0.945) is the square root of the one for height. So we would expect the height's exponent-base to be about 0.893.
-
+## More extensions!
+* Try different balls; how do their _b_ values compare?
+* Try different surfaces
 
 
