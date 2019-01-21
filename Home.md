@@ -8,9 +8,11 @@ For now, one issue is that there are many related ideas that are important in th
 ## Linearizing data by taking the log
 When you have data that are truly exponential, you can take the log of the "y" variable. If you plot that against x, you will get a straight line. 
 
-Here is what that graph looks like for our data (log is base 10 here):
+Here is what that graph looks like for our data (natural log here):
 
-![linearized graph](https://www.eeps.com/assets/linearized-ping-pong.png)
+![linearized graph](https://www.eeps.com/assets/linearized-ping-pong-ln.png)
+
+We've put a line on this very straight graph. The slope, -0.056, has to do with the "base" _b_ of the function. It's its natural log, implying that the base is about 0.9455, which is just what we got doing the fit "by hand" with sliders. The intercept, 5.22, is the natural log of the coefficient _A_, which implies that _A_ is about 185, which also matches.  
 
 ## Ratios of intervals should be roughly constant
 If the function is really exponential, the value for one bounce will be a constant fraction of the previous bounce. We can test that as well by computing the next-bounce-ratio and graphing it:
