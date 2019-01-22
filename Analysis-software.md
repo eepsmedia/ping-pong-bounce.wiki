@@ -1,4 +1,7 @@
 # Data Analysis Software
+What software should you use to do this? Here are some thoughts.
+
+For a description of various paths for getting and analyzing data in this activity, [see the Workflow page](Workflow).
 
 ## Fathom
 We originally developed this activity using Fathom, which is perfect for it. It supports collecting data from Vernier sensors via the LabPro interface right out of the box; it lets you calculate new attributes (such as the intervals) within the software; lets you make multiple graphs; it lets you copy one point per bounce and paste the points into a new collection; and happily plots several thousand points. 
@@ -33,5 +36,5 @@ CODAP does it all, mostly. Its formulas and functions are not as pretty as those
 
 What CODAP cannot do is to record the sound data itself. It does read data from Vernier sensors, but not at as high a data rate as Fathom or Logger _Pro_. This is because it's running in a browser, and the wizards of that technology have not yet cracked that nut.
 
-## Possible Workflows
-### Getting the 
+## Oh: Excel, Numbers, etc.
+There is a potential role for regular old spreadsheets. 
