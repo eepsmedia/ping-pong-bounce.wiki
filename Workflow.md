@@ -51,4 +51,7 @@ Now you're ready to model. If you plan to use CODAP, you're ready.
 
 But if you want to use Desmos, you have to get the data from where you are into that program. If you're in a spreadsheet, just copy the relevant columns of cells and paste into a Desmos panel. You will get a table, and the graph will scale to fit the points. 
 
+The tricky bit is selecting the relevant parts. If you just want two columns in your Desmos document (`bounce` and `interval`, you have to make sure to copy only those two columns. This might require moving them together. You would not copy `time`, and that's fine. You don't need it for the modeling step.
+
 If you're in CODAP and want to model in Desmos, it will be easiest to export the data to `csv`, open it in a spreadsheet, even Google Sheets, and then import that into Desmos as before.
+
