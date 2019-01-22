@@ -23,4 +23,5 @@ Yes and yes — but the base of the exponent for time (ours is about b = 0.945) 
 * Try different balls; how do their _b_ values compare?
 * Try different surfaces
 
-
+## Esoteric math discussion
+Which is the right model --- a discrete one like a sequence or series, or a continuous one like a function? Does it matter? How do the two look different? Can you write an algorithm to convert one to the other?
