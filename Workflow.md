@@ -27,9 +27,11 @@ You now have maybe 4000 points representing 4 seconds of sound. Each case has a 
 
 If you used Plan C above, this step is already done.
 
-At this point you have bounce numbers and times for each bounce. But there is more to do before you model. 
+At this point you have bounce numbers and times for each bounce. But there is more to do before you model. You must compute the intervals between the bounces, and you might want elapsed time since the first bounce, or the ratios between adjacent intervals. 
 
-First, intervals. You will model the time _between_ the bounces, not the bounces themselves. So make a new column, perhaps called `interval`, that computes the time between the current bounce and the next one. 
+> We will describe how to get the computer to do this. But at this point you might have between 10 and 30 bounces to deal with. If you have a classroom full of students, it is not too hard to calculate these by hand and simply type them in. 
+
+Using the computer? OK, first, let's do intervals. You will model the time _between_ the bounces, not the bounces themselves. So make a new column, perhaps called `interval`, that computes the time between the current bounce and the next one. 
 
 In CODAP or Fathom, the formula will look like this: 
 
