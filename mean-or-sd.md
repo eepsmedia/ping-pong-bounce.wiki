@@ -14,5 +14,14 @@ An alternative is to average the absolute value of the sound, or square the soun
 And a beautiful thing happens. Now all the data are positive and it becomes easier to recognize exactly when the bounce sound begins. 
 
 Here are two graphs:
-![Graph of the first bounce using mean.](https://www.eeps.com/assets/pingpong-bounce-one-using-mean)
-![Graph of the first bounce using sd.](https://www.eeps.com/assets/pingpong-bounce-one-using-SD)
+<table>
+<tr> <th>Using mean</th><th>Using SD</th></tr>
+<tr>
+<td><img src = "https://www.eeps.com/assets/pingpong-bounce-one-using-mean.png" width=300 height=300></td>
+<td><img src = "https://www.eeps.com/assets/pingpong-bounce-one-using-SD.png" width=300 height=300></td>
+</tr>
+</table>
+
+Notice how much cleaner the SD version is! And think about how we would choose a point to represent the bounce time. In the mean version, I've generally picked the highest amplitude. But that may not be best; in the SD it's much clearer when the bounce sound begins. An informal test suggests that using "bounce onset time" from the SD version gives a very clean exponential result.
+
+In addition, in the SD version, you can see the "echo" about 10 ms after the main bounce, and you can see that the later possible signal in the mean version, at about `time` = 170 ms, may not be real after all.  
