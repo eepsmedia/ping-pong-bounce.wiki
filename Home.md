@@ -12,3 +12,4 @@ This repository was created as part of developing a paper for publication.
 ## Other issues
 
 * [Extensions](Extensions-etc)
+* [Reflection on analysis software](Analysis-software)
