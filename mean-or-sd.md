@@ -20,6 +20,10 @@ Here are two graphs:
 <td><img src = "https://www.eeps.com/assets/pingpong-bounce-one-using-mean.png" width=300 height=300></td>
 <td><img src = "https://www.eeps.com/assets/pingpong-bounce-one-using-SD.png" width=300 height=300></td>
 </tr>
+<tr>
+<td>Data in the paper is like this because it's the style that the Vernier sensors output.</td>
+<td>This actually gives slightly cleaner results.</td>
+</tr>
 </table>
 
 Notice how much cleaner the SD version is! And think about how we would choose a point to represent the bounce time. In the mean version, I've generally picked the highest amplitude. But that may not be best; in the SD it's much clearer when the bounce sound begins. An informal test suggests that using "bounce onset time" from the SD version gives a very clean exponential result.
