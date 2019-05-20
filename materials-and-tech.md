@@ -16,7 +16,7 @@ First of all: you don't have to record the sound. Use [our data from this reposi
 
 But if you want to record your own data, one plan (at the harder-but-cool level) is to use a [Vernier sound sensor](https://www.vernier.com/products/sensors/microphones/gdx-snd/) and its associated software. 
 
-We used Vernier equipment originally in class, but we redid an analysis for this paper. In order to give readers the actual sound, we decided to record a high-quality sound file and use that as a source of data. 
+We used Vernier equipment originally in class, but we redid an analysis for this paper. In order to give readers [the actual sound](https://www.eeps.com/audio/pingpong.wav), we decided to record a high-quality sound file and use that as a source of data. 
 We happened to have a license to Adobe Audition from another project, which is pretty deluxe. [Audacity](https://www.audacityteam.org/) is free and open source, and will do just as well. For either of those, just have your computer and its mike near the bouncing ball. There are many other programs that record sound; just be sure that it can output sound in some suitable format. For us, that format was `.wav`. 
 
 ## Analysis Software
