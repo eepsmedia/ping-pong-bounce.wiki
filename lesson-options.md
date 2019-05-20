@@ -1,4 +1,4 @@
-# Lesson Options and Ideas
+# Lesson options and ideas
 
 There are many lesson plans available online for the activity where you analyze _heights_ of bouncing balls as a function of bounce number. They mostly work for our idea of using sound, though we will have additional material.
 
@@ -22,3 +22,13 @@ That row has the first bounce _time_ and the first bounce _interval_.
    * Discuss the meaning of the "b" base (it's the ratio)
    * Discuss how the function changes as they change the parameters.
    * Discuss how they think the functions would be different with a different starting height, a different ball, a different surface.
+
+# Where does this fit?
+The infinite-sum part, in contrast, really does not stand on its own as a lesson; 
+most students will not understand what's going on until they think about the bounce times and understand 
+that the intervals between them really decrease exponentially.
+
+Therefore it helps to think about where these lessons might fit in the curriculum. For example:
+* The exponential decay part might fit in Algebra II or wherever exponential functions are introduced, giving special emphasis to the repeated-multiplication aspect. Then, in Precalculus, or wherever infinite series appear, you can remind students of their earlier experience, possibly even having saved the data. 
+* Students might have done bouncing balls with height in Algebra II. Then you could do the exponential activity with time intervals in Precalculus, focusing more on the function and the data wrangling; then following it with infinite series, assuming that topic comes later.
+* Either or both parts described in the paper could be projects or "portfolio" tasks, perhaps one of a menu of choices students could choose. 
