@@ -5,7 +5,7 @@ This repository was originally created as part of developing a paper for publica
 
 ## What is where?
 * Read [the lesson options](lesson-options) page for suggestions on how to do this in the classroom.
-* Read [Workflow](Workflow) for a detailed description of how to get the data.
+* Read [Data Wrangling](data-wrangling) for a detailed description of how to get the data and get it into the form you need.
 * [Extensions](Extensions-etc)
 * The [materials and technology](materials-and-tech) page describes the equipment and various software options.
 * The **data** folder has files you can use if you want to do the activity but can't actually record sound yourself and turn that into data.
