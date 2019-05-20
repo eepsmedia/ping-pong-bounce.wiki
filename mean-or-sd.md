@@ -21,8 +21,8 @@ Here are two graphs:
 <td><img src = "https://www.eeps.com/assets/pingpong-bounce-one-using-SD.png" width=300 height=300></td>
 </tr>
 <tr>
-<td>Data in the paper is like this because it's the style that the Vernier sensors output.</td>
-<td>This actually gives slightly cleaner results.</td>
+<td>Data in the paper is like this.</td>
+<td>This gives slightly cleaner results.</td>
 </tr>
 </table>
 
