@@ -1,5 +1,7 @@
 # Data Analysis Software
-What software should you use to do this? Here are some thoughts.
+This is an intriguing use of technology. You do not have to settle for data that only “sort of” show an exponential pattern. Using the computer to aid in measurement creates new opportunities—precise times for 30 bounces in sequence!—but also new challenges, for example, deciding which point best represents the time of the bounce.
+
+But what software should you use to do this? Here are some thoughts.
 
 For a description of various paths for getting and analyzing data in this activity, [see the Workflow page](Workflow).
 
