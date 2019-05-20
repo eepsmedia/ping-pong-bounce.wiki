@@ -1,7 +1,7 @@
 # Materials and Technology
 This is an intriguing use of technology. You do not have to settle for data that only “sort of” show an exponential pattern. Using the computer to aid in measurement creates new opportunities—precise times for 30 bounces in sequence!—but also new challenges, for example, deciding which point best represents the time of the bounce.
 
-For a description of various paths for getting and analyzing data in this activity, [see the Workflow page](Workflow).
+For a description of various paths for getting and analyzing data in this activity, [see the data wrangling page](data-wrangling).
 
 ## Balls and Surfaces
 We used a ping-pong ball and a hard surface, simply because of the crisp sound of the ball bounce. You could use any ball or any surface, as long as you can hear it. 
