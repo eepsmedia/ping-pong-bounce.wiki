@@ -1,5 +1,7 @@
-# Possible Workflows
-## Getting the original sound data
+# Data Wrangling
+You will need to decide how much of this "data wrangling" you want students to do, and how much you will do for them. This is an increasingly important skill.
+
+## Getting smoothed (Vernier-like) sound data
 By this we mean, the file with a few thousand points; the paper's file has about 3600 points, one every 0.001 second.
 
 * Use Vernier hardware and software set to collect data at 1000 Hz, then get the results into a suitable format, e.g., a `.csv` file. You will probably need to trim the data or use "triggering" to eliminate the time before the sound starts or after it ends. 
