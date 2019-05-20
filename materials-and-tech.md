@@ -4,7 +4,7 @@ This is an intriguing use of technology. You do not have to settle for data that
 For a description of various paths for getting and analyzing data in this activity, [see the data wrangling page](data-wrangling).
 
 ## Balls and Surfaces
-We used a ping-pong ball and a hard surface, simply because of the crisp sound of the ball bounce. You could use any ball or any surface, as long as you can hear it. 
+We used a ping-pong ball and a hard surface, simply because of the crisp sound of the ball bounce. You could use any ball or any surface, as long as you can hear it. Ping-pong balls have a very high bounce ratio, though; that means you can get lots of bounces, which is great.
 
 You could conceivably use video—and count frames—but then your time resolution is only 1/30 of a second. This would be fine for a longer sequence of bounces, e.g., a basketball. 
 
