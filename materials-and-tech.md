@@ -1,6 +1,8 @@
 # Materials and Technology
 This is an intriguing use of technology. You do not have to settle for data that only “sort of” show an exponential pattern. Using the computer to aid in measurement creates new opportunities—precise times for 30 bounces in sequence!—but also new challenges, for example, deciding which point best represents the time of the bounce.
 
+For a description of various paths for getting and analyzing data in this activity, [see the Workflow page](Workflow).
+
 ## Balls and Surfaces
 We used a ping-pong ball and a hard surface, simply because of the crisp sound of the ball bounce. You could use any ball or any surface, as long as you can hear it. 
 
@@ -9,8 +11,8 @@ You could conceivably use video—and count frames—but then your time resoluti
 ## Recording the Sound
 First of all: you don't have to record the sound. Use [our data from this repository](https://github.com/eepsmedia/ping-pong-bounce/tree/master/data) if you wish. 
 * Easiest: give students the bounces themselves (`30 bounces.csv`)
-* Harder but cool: give students the sound at 1000 Hx: (`sound of bounces 3.6 seconds.csv`)
-* Hardest, coolest, quite a project: use raw data: (`pingpong.wav`)
+* Harder but cool: give students the sound at 1000 Hz: (`sound of bounces 3.6 seconds.csv`)
+* Hardest, coolest, quite a project: use raw data: (`pingpong.wav`). You will need to extract the data from that file (`pingpong raw.csv` is an example as CSV), but that's several hundred thousand points. To reduce that to a few thousand, smooth it to 1000 points per second. Look in [the **code** folder](https://github.com/eepsmedia/ping-pong-bounce/tree/master/code) for Python scripts to perform this magic. 
 
 But if you want to record your own data, one plan (at the harder-but-cool level) is to use a [Vernier sound sensor](https://www.vernier.com/products/sensors/microphones/gdx-snd/) and its associated software. 
 
@@ -18,9 +20,7 @@ We used Vernier equipment originally in class, but we redid an analysis for this
 We happened to have a license to Adobe Audition from another project, which is pretty deluxe. [Audacity](https://www.audacityteam.org/) is free and open source, and will do just as well. For either of those, just have your computer and its mike near the bouncing ball. There are many other programs that record sound; just be sure that it can output sound in some suitable format. For us, that format was `.wav`. 
 
 ## Analysis Software
-But what software should you use to do this? Here are some thoughts.
-
-For a description of various paths for getting and analyzing data in this activity, [see the Workflow page](Workflow).
+Once you have sound data, what software should you use to do the rest of the analysis? Here are some thoughts.
 
 ### Fathom
 We originally developed this activity using Fathom, which is perfect for it. It supports collecting data from Vernier sensors via the LabPro interface right out of the box; it lets you calculate new attributes (such as the intervals) within the software; lets you make multiple graphs; it lets you copy one point per bounce and paste the points into a new collection; and happily plots several thousand points. 
