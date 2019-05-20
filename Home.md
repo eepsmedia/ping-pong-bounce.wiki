@@ -1,13 +1,14 @@
 # Welcome to the ping-pong-bounce wiki!
-In this space, we'll discuss whatever we need to. 
+This repository was originally created as part of developing a paper for publication, but can now be a place for additional explanation of topics in the paper, and discussion of issues that arise after publication.
 
-This repository was created as part of developing a paper for publication. 
+## What is where?
+* The **data** folder has files you can use if you want to do the activity but can't actually record sound yourself and turn that into data.
+* The **code** folder has Python scripts that I used to convert an original `.wav` sound file into a `.csv` so that I would upload it into a data analysis package.
 
 ## Questions for Readers
 
 * What would you change, add, or remove?
 * Have you seen this idea anywhere else?
-* Should it be a published paper? If so, where? (I had been thinking of this as _Mathematics Teacher_ or whatever it morphs into, but I'm not convinced. They don't do a lot of data-heavy articles. Perhaps it's time they did?)
 
 ## Other issues
 
