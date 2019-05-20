@@ -23,6 +23,16 @@ That row has the first bounce _time_ and the first bounce _interval_.
    * Discuss how the function changes as they change the parameters.
    * Discuss how they think the functions would be different with a different starting height, a different ball, a different surface.
 
+# Where does this fit?
+The infinite-sum part, in contrast, really does not stand on its own as a lesson; 
+most students will not understand what's going on until they think about the bounce times and understand 
+that the intervals between them really decrease exponentially.
+
+Therefore it helps to think about where these lessons might fit in the curriculum. For example:
+* The exponential decay part might fit in Algebra II or wherever exponential functions are introduced, giving special emphasis to the repeated-multiplication aspect. Then, in Precalculus, or wherever infinite series appear, you can remind students of their earlier experience, possibly even having saved the data. 
+* Students might have done bouncing balls with height in Algebra II. Then you could do the exponential activity with time intervals in Precalculus, focusing more on the function and the data wrangling; then following it with infinite series, assuming that topic comes later.
+* Either or both parts described in the paper could be projects or "portfolio" tasks, perhaps one of a menu of choices students could choose. 
+
 # How much munging?
 You have choices about how much of the "[data wrangling](https://github.com/eepsmedia/ping-pong-bounce/wiki/data-wrangling)" students will do.
 * You could give them the data about the bounce times directly, that is, 30 rows, one per bounce. 
@@ -34,13 +44,3 @@ You have choices about how much of the "[data wrangling](https://github.com/eeps
 * You could let them record the bounces with their computers and produce the `.wav` themselves.
 
 Next time I do this, I will try to do one of the "1000 Hz" options.  
-
-# Where does this fit?
-The infinite-sum part, in contrast, really does not stand on its own as a lesson; 
-most students will not understand what's going on until they think about the bounce times and understand 
-that the intervals between them really decrease exponentially.
-
-Therefore it helps to think about where these lessons might fit in the curriculum. For example:
-* The exponential decay part might fit in Algebra II or wherever exponential functions are introduced, giving special emphasis to the repeated-multiplication aspect. Then, in Precalculus, or wherever infinite series appear, you can remind students of their earlier experience, possibly even having saved the data. 
-* Students might have done bouncing balls with height in Algebra II. Then you could do the exponential activity with time intervals in Precalculus, focusing more on the function and the data wrangling; then following it with infinite series, assuming that topic comes later.
-* Either or both parts described in the paper could be projects or "portfolio" tasks, perhaps one of a menu of choices students could choose. 
