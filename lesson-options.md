@@ -39,9 +39,7 @@ You have choices about how much of the "[data wrangling](https://github.com/eeps
 * You could give them the data about the bounce times directly, that is, 30 rows, one per bounce. 
    * If you compute the intervals for them, they still have to fit the exponential.
    * If you do not, they get to compute and enter the intervals.
-* You could give students sound data already processed to have 1000 data points per second (1000 Hz). In that case, students have to find the time for each bounce and somehow make a new dataset with one row per bounce. 
-* You could let students take data using a sound sensor at 1000 Hz, so that they get to bounce the ball themselves and cope with getting the data into their analysis package.
+* You could give students sound data already processed to have 1000 data points per second (1000 Hz). In that case, students have to find the time for each bounce and somehow make a new dataset with one row per bounce. This is what we did; it would be great to have students do more, but there is only so much time.
+* You could let students take data using a sound sensor at 1000 Hz, so that they get to bounce the ball themselves and cope with getting the data into their analysis package. We did this as a whole class instead of as individuals. 
 * You could give them a `.wav` file and let them run the Python script that converts it to 1000 Hz.
 * You could let them record the bounces with their computers and produce the `.wav` themselves.
-
-Next time I do this, I will try to do one of the "1000 Hz" options.  
