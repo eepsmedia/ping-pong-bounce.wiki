@@ -30,8 +30,8 @@ We originally developed this activity using Fathom, which is perfect for it. It 
 
 The problem is, it will become obsolete the next time OS X updates, and there is currently no plan to avoid that problem. 
 
-### Logger _Pro_
-The native Vernier software is the best at getting data from the sensors at whatever data rate you want, but it's not as facile with general data analysis, managing different variables, copying subsets, and the like; and it does not support univariate graphs, so you can't look at the distribution of ratios. 
+### Logger _Pro_ and its kin
+The [native Vernier software](https://www.vernier.com/products/software/) is the best at getting data from the sensors at whatever data rate you want, but it's not as facile with general data analysis, managing different variables, copying subsets, and the like; and it does not support univariate graphs, so you can't look at the distribution of ratios. 
 
 Also, no sliders (I think; it's been a while!)
 
