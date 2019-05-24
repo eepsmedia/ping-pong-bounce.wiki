@@ -6,8 +6,8 @@ This repository was originally created as part of developing a paper for publica
 ## What is where?
 ### Advice
 * Read [the lesson options](lesson-options) page for suggestions on how to do this in the classroom.
-* Read [Data Wrangling](data-wrangling) for a detailed description of how to get the data and get it into the form you need.
 * The [materials and technology](materials-and-tech) page describes the equipment and various software options.
+* Read [data wrangling](data-wrangling) for a detailed description of how to get the data and get it into the form you need.
 * [Extensions](Extensions-etc)
 * Read about some data analysis options we explored in [this page about using the mean or standard deviation](mean-or-sd).
 
