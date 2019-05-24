@@ -17,6 +17,7 @@ That row has the first bounce _time_ and the first bounce _interval_.
    * Observe how, if the ratio is constant, the value for each interval is a power of that ratio times the first interval.
 1. Ask students to plot a function on that graph that matches the data as well as possible. 
    * In either CODAP or Desmos, encourage them to use a slider for the value of the base of the exponent (the ratio)
+   * Note: Mathematical purists may complain that the domain of this relationship is the whole numbers: you can't have a value for bounce number two and a half. True. So you could make your model discrete, plotting a second set of points rather than a curve. This works well in Desmos. But for our precalc class, heading towards exponential functions, the curve worked well. 
 1. Debrief the function choices
    * Discuss the meaning of the "A" coefficient (it's the zeroth interval)
    * Discuss the meaning of the "b" base (it's the ratio)
