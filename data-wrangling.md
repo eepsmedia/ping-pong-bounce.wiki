@@ -1,4 +1,4 @@
-# Data Wrangling
+# Data wrangling
 You will need to decide how much of this "data wrangling" you want students to do, and how much you will do for them. This is an increasingly important skill.
 
 ## Getting smoothed (Vernier-like) sound data
