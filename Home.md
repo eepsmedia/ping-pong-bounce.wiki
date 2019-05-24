@@ -10,7 +10,7 @@ This repository was originally created as part of developing a paper for publica
 * Read [data wrangling](data-wrangling) for a detailed description of how to get the data and get it into the form you need.
 * [Extensions](Extensions-etc)
 * Read about some data analysis options we explored in [this page about using the mean or standard deviation](mean-or-sd) when we reduced the sound file from 44100 to 1000 Hz. 
-* About [Zeno's paradox(es)]
+* About [Zeno's paradox(es)](zeno)
 
 ### Downloads
 * The [**data** folder](https://github.com/eepsmedia/ping-pong-bounce/tree/master/data)
