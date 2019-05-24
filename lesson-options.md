@@ -8,7 +8,7 @@ Here is one outline for the exponential-decay part:
 1. Have students predict how the time between bounces will vary with bounce number. The explicit task is: _draw the graph you think you will get when you plot the data_. (Students will be terrible at this if you don't do this often. That's OK.)
 1. Somehow, get data. Other pages in this wiki elaborate on the many ways this could happen. Basically, you can get your own or use ours. We collected one set of sound data for the class and shared it; then groups collaborated to identify bounce times in the sound data to the nearest millisecond.
 1. Have students enter bounce data in Desmos or CODAP and reflect on how their predictions do or do not resemble the actual data.
-   * Be sure students label the first bounce as bounce zero, and the first interval (bounce 0 to bounce 1) as interval zero. That is, the first row in the table has zero as its "bounce _number_". 
+   * Be sure students label the first bounce as bounce zero, and the first interval (bounce 0 to bounce 1) as interval zero. That is, the first row in the table has zero as its "bounce _number_." 
 That row has the first bounce _time_ and the first bounce _interval_. 
 1. Discuss or explain how the bounce times relate to one another
    * Be sure students notice that the intervals are getting smaller
