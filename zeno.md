@@ -1,0 +1,8 @@
+# Zeno's paradoxes
+Zeno of Elea (495–430 BCE) was a Greek philosopher. [Here is his Wikipedia page](https://en.wikipedia.org/wiki/Zeno_of_Elea).
+
+He is famous among math teachers for a set of paradoxes, especially one that Aristotle described as "Achilles and the Tortoise." Imagine a race between the two. Achilles is fast, so he gives the tortoise a head start, say, 100 meters. When Achilles starts, he must first run that 100 meters. During that time, the Tortoise will have moved. During the next interval, Achilles runs to the place where the tortoise was—but during that time the Tortoise will have advanced again. As a result (Zeno reasons), Achilles must always be behind the Tortoise. And yet he would obviously win the race. What gives?
+
+Today we can see this as an application of infinite series, analogous to the bouncing ball; if we ask, "how long will Achilles be behind the Tortoise?" and add up the infinitely many intervals, we would get a finite total time, resolving the paradox. 
+
+Another example I call the vacation paradox: In many jobs, you accrue vacation at a particular rate, for example, one day per month. So after ten months, you decide to take a two-week vacation. This is paid vacation as an employee, so while you are on vacation, you continue to accrue vacation at the same rate—in this case, you get an additional half a day. So you decide to stay away another half day, during which, of course, you accrue more vacation. Since you never stop accruing (Zeno might reason), you can stay on vacation forever! Yet if you tried that you would certainly lose your job. Paradox.
