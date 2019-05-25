@@ -1,6 +1,9 @@
 # Welcome to the ping-pong-bounce wiki!
 This repository was originally created as part of developing a paper for publication, but is now a place for additional explanation of topics in the paper, and discussion of issues that arise after publication.
 
+## Abstract:
+We extend a traditional bouncing ball activity for introducing exponential functions by modeling the time between bounces instead of the bounce heights. As a consequence, we can also model the total time of bouncing (and resolve Zeno’s paradox) using an infinite geometric series. 
+
 (The paper: link to journal will go here upon acceptance)
 
 ## What is where?
