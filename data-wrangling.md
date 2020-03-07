@@ -1,6 +1,12 @@
 # Data wrangling
 You will need to decide how much of this "data wrangling" you want students to do, and how much you will do for them. This is an increasingly important skill.
 
+But first, why is this an issue? There are two challenges here, one technical, one conceptual. 
+
+* If you use a Vernier (or Pasco, or...) sound sensor, you can set the data rate. To get good data, you need at least 1000 points per second, which means you'll have a "sound" data set of at least 3000 points. But you may not have a sensor. You will, however, have a phone, which is newer technology and can make excellent sound recordings easily at a CD data rate: 44100 points per second. But this implies a data file with maybe 150,000 points, which will bring CODAP to its knees. You will also have to get the data from the `.wav` file into a form you can read. This means extracting the data from the file and also converting, say, every group of 44.1 points into a single value to reduce the data rate. (Why bother even having a `.wav` file? Because you can actually _listen_ to it!)
+
+* Once you have the time-series sound data --- sound pressure against _time_ --- you then convert those 3000 points into maybe 30 points by identifying the times of the bounces themselves, eventually getting interval against _bounce number_. This is another view of the data, but one that is no longer a picture of the sound itself, but rather a succinct description of the phenomena (the bounces) you can see in the original data. It can be hard for students to understand this transformation and the relationship of one graph to the other. Do not hesitate to linger over this and return to it again and again; and be skeptical of any student's apparent deep understanding!
+
 ## Getting smoothed (Vernier-like) sound data
 By this we mean, the file with a few thousand points; the paper's file has about 3600 points, one every 0.001 second.
 
