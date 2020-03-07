@@ -24,7 +24,7 @@ You now have maybe 4000 points representing 4 seconds of sound. Each case has a 
 1. Make a new variable for the `bounce` number, starting with zero. So you have at least `bounce` and `time`.
 1. Save the result in a new file.
 ### Plan B: Typing it in
-1. Open the sound file in CODAP, Fathom, or, if you're desperate, in a spreadsheet such as Excel. 
+1. Open the sound file in CODAP, Fathom, or, if you're desperate, in a spreadsheet such as Excel. (If you have audio editing software, you could open the original `.wav` file or `.mp3` or whatever.)
 1. Make a graph showing sound level as a function of time.
 1. Zoom in to each bounce, and write down the time.
 1. Starting with bounce number zero, enter the bounce numbers and times in a new file, e.g., a CODAP table or a spreadsheet.
