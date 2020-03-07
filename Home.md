@@ -4,7 +4,7 @@ This repository was originally created as part of developing a paper for publica
 ## Abstract:
 We extend a traditional bouncing ball activity for introducing exponential functions by modeling the time between bounces instead of the bounce heights. As a consequence, we can also model the total time of bouncing (and resolve Zeno’s paradox) using an infinite geometric series. 
 
-(The paper: link to journal will go here upon acceptance)
+(The paper: https://nctm.org/mtlt11303f9)
 
 ## What is where?
 ### Advice
