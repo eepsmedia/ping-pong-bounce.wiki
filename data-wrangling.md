@@ -20,7 +20,7 @@ You now have maybe 4000 points representing 4 seconds of sound. Each case has a 
 ### Plan A: Selection method
 1. Open the sound file in CODAP, Fathom, or, if you're desperate, in a spreadsheet such as Excel. 
 1. Make a graph showing sound level as a function of time.
-1. Select one point per bounce, and delete the rest.
+1. Select one point per bounce, and delete the rest. (In CODAP, you could also **Set Aside** the rest.)
 1. Make a new variable for the `bounce` number, starting with zero. So you have at least `bounce` and `time`.
 1. Save the result in a new file.
 ### Plan B: Typing it in
